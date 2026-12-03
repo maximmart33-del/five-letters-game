@@ -1,0 +1,8 @@
+{
+  "appId": "com.fiveletters.game",
+  "appName": "5 Букв",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
